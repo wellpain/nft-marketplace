@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+*.log
+nft-marketplace.db
+uploads/*
+!uploads/.gitkeep
+cache/
+artifacts/
+typechain-types/
+server.exe
+*.exe~
+.idea/
+*.db
